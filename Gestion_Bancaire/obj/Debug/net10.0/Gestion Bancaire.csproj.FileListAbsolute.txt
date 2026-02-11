@@ -1,0 +1,5 @@
+C:\Users\youho\OneDrive\Desktop\Formation_Baila\Projet_6\Csharp_consol\Gestion_Bancaire\obj\Debug\net10.0\Gestion Bancaire.csproj.AssemblyReference.cache
+C:\Users\youho\OneDrive\Desktop\Formation_Baila\Projet_6\Csharp_consol\Gestion_Bancaire\obj\Debug\net10.0\Gestion Bancaire.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\youho\OneDrive\Desktop\Formation_Baila\Projet_6\Csharp_consol\Gestion_Bancaire\obj\Debug\net10.0\Gestion Bancaire.AssemblyInfoInputs.cache
+C:\Users\youho\OneDrive\Desktop\Formation_Baila\Projet_6\Csharp_consol\Gestion_Bancaire\obj\Debug\net10.0\Gestion Bancaire.AssemblyInfo.cs
+C:\Users\youho\OneDrive\Desktop\Formation_Baila\Projet_6\Csharp_consol\Gestion_Bancaire\obj\Debug\net10.0\Gestion Bancaire.csproj.CoreCompileInputs.cache
